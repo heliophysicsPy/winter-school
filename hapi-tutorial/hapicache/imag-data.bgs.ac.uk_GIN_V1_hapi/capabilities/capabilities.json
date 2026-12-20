@@ -1,0 +1,12 @@
+{
+  "HAPI": "3.1",
+  "status": {
+    "code": 1200,
+    "message": "ok"
+  },
+  "outputFormats": [
+    "csv",
+    "json",
+    "binary"
+  ]
+}
